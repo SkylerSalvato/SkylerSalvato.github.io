@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salvato Studio — Training Assembler &amp; Garmin Workout Tools</title>
+  <meta name="description" content="Salvato Studio builds Training Assembler, a local-first Garmin workout authoring and 80/20 training plan suite with native swim equipment, text-based input, and zone injection.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand" href="index.html">
+        <img class="brand-mark" src="assets/logo.png" alt="Salvato Studio logo" width="40" height="40">
+        <span>Salvato Studio</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a class="active" href="index.html">Overview</a>
+        <a href="#features">Training Assembler</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#company">Company</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Salvato Studio · Endurance Software</span>
+          <h1>Precision workout authoring for Garmin athletes and coaches.</h1>
+          <p class="hero-lead">
+            <strong>Training Assembler</strong> combines the speed of text-based workout syntax with full native Garmin device fidelity—including swim equipment, lap-button rest steps, custom intra-zone targeting, and 80/20 training plan generation—while keeping your training data local to your device.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#features">Explore Training Assembler</a>
+            <a class="btn btn-secondary" href="privacy.html">Privacy &amp; Data Policy</a>
+          </div>
+          <div class="hero-meta">
+            <span>Local-first storage</span>
+            <span>·</span>
+            <span>Garmin Training API integration</span>
+            <span>·</span>
+            <span>Swim, Bike &amp; Run</span>
+          </div>
+        </div>
+
+        <aside class="preview-card" aria-label="Example Training Assembler text workout">
+          <div class="preview-bar">
+            <div class="preview-dots" aria-hidden="true">
+              <i></i><i></i><i></i>
+            </div>
+            <span>swim-threshold-set.ta</span>
+          </div>
+          <div class="preview-body">
+<pre class="code-block"><span class="tok-comment"># Tags: #swim #threshold #pull-buoy</span>
+<span class="tok-key">Sport:</span> Swim (25m Pool)
+
+<span class="tok-key">Warmup</span>
+- 300m <span class="tok-val">Z1 Easy</span>
+
+<span class="tok-key">Main Set 4x</span>
+- 200m <span class="tok-val">Z4 Medium</span> <span class="tok-gear">[equip: paddles, pull_buoy]</span>
+- <span class="tok-val">Rest until lap pressed</span>
+
+<span class="tok-key">Cooldown</span>
+- 200m <span class="tok-val">Z1 Easy</span> <span class="tok-gear">[equip: fins]</span></pre>
+          </div>
+          <div class="preview-footer">
+            <span class="pill pill-accent">Text DSL to Native Garmin JSON</span>
+            <span class="pill pill-green">Swim Equipment</span>
+            <span class="pill pill-amber">Intra-Zone Injection</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Training Assembler Capabilities</h2>
+          <p>
+            Built to eliminate tedious form-clicking without giving up the native Garmin workout options athletes actually rely on.
+          </p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card">
+            <span class="card-tag">Authoring &amp; Native Fidelity</span>
+            <h3>Text-Based Input + Native Garmin Options</h3>
+            <p>
+              Draft structured intervals rapidly with clean text syntax while compiling directly to native Garmin Training API fields—including pool swim equipment (paddles, fins, snorkel, pull buoy, kickboard) and native triggers like <em>rest until lap button pressed</em>.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">Organization</span>
+            <h3>Grouping &amp; Multi-Facet Filtering</h3>
+            <p>
+              Browse your saved workout library by sport, energy system, required equipment, duration, or custom tags instead of trying to memorize exact workout titles.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">Target Calibration</span>
+            <h3>App-Agnostic Zone &amp; Intensity Injection</h3>
+            <p>
+              Create generic, reusable workouts once and inject an athlete’s personal zone definitions dynamically. Apply <strong>Easy</strong>, <strong>Medium</strong>, or <strong>Hard</strong> modifiers to target the lower, middle, or upper range of a zone—preventing mismatched zones across apps and devices.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">Periodization</span>
+            <h3>80/20 Polarized Plan Generator</h3>
+            <p>
+              Automatically assemble balanced multi-week training plans targeting 80% low-intensity aerobic work and 20% moderate-to-high-intensity sessions, scaled across different weekly training volume tiers.
+            </p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="architecture" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Local-First Architecture, Hosted Only for Delivery</h2>
+          <p>
+            Your workouts, athlete zone configurations, and generated plans stay under your control on your own machine. Salvato Studio operates a focused relay API solely to authorize with Garmin and schedule planned workouts to your calendar.
+          </p>
+        </div>
+
+        <div class="arch-grid">
+          <article class="card">
+            <span class="step-num">1</span>
+            <h3>Local Workout Workspace</h3>
+            <p>
+              Training Assembler runs locally on your computer. Your saved workout library, tags, zone profiles, and 80/20 plans reside on your device—not in a third-party cloud database.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="step-num">2</span>
+            <h3>Explicit Garmin OAuth Consent</h3>
+            <p>
+              When you choose to sync, you authorize Training Assembler via Garmin’s official OAuth flow. You remain in full control and can revoke access at any time in Garmin Connect.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="step-num">3</span>
+            <h3>Scheduled Calendar Delivery</h3>
+            <p>
+              Salvato Studio’s hosted delivery API validates your compiled workout payload and transmits it over HTTPS to the Garmin Training API so it appears on your Garmin Connect calendar as a planned activity.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="company" class="section">
+      <div class="container">
+        <div class="company-box">
+          <div>
+            <div class="section-header" style="margin-bottom: 16px;">
+              <h2>About Salvato Studio</h2>
+              <p>
+                Salvato Studio is an independent software studio focused on practical, athlete-centric endurance training tools built around open local data and modern API integrations.
+              </p>
+            </div>
+            <p style="margin: 0; color: var(--text-muted); font-size: 0.95rem;">
+              For Garmin Developer Program verification, support inquiries, or data/privacy requests, please reach out using the contact details listed here.
+            </p>
+          </div>
+
+          <div class="company-details">
+            <div class="detail-row">
+              <span class="detail-label">Location</span>
+              <span class="detail-value">Georgia, United States</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Support &amp; Privacy Email</span>
+              <span class="detail-value"><a href="mailto:skylersalvato@gmail.com">skylersalvato@gmail.com</a></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Salvato Studio · Georgia, United States</span>
+        <div class="footer-links">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+          <a href="mailto:skylersalvato@gmail.com">Contact</a>
+        </div>
+      </div>
+      <p class="disclaimer-note">
+        Salvato Studio and Training Assembler are independent products and are not affiliated with, endorsed by, or sponsored by Garmin Ltd. (or its subsidiaries) or Intervals.icu. Garmin and Garmin Connect are trademarks of Garmin Ltd. or its subsidiaries.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

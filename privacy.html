@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Salvato Studio &amp; Training Assembler</title>
+  <meta name="description" content="Privacy Policy for Salvato Studio and Training Assembler, explaining local-first storage, Garmin Connect OAuth integration, and data handling practices.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand" href="index.html">
+        <img class="brand-mark" src="assets/logo.png" alt="Salvato Studio logo" width="40" height="40">
+        <span>Salvato Studio</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Overview</a>
+        <a href="index.html#features">Training Assembler</a>
+        <a href="index.html#architecture">Architecture</a>
+        <a class="active" href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="legal-wrap">
+      <span class="eyebrow">Legal &amp; Compliance</span>
+      <h1>Privacy Policy</h1>
+      <p class="legal-meta">
+        Effective Date: December 24, 2026 &nbsp;|&nbsp; Operator: Salvato Studio (Georgia, United States)
+      </p>
+
+      <div class="callout">
+        <strong>Summary:</strong> Training Assembler is designed to run locally on your own device so your workout library, zone profiles, and training plans stay in your control. Our hosted delivery API is used strictly to authorize with Garmin Connect (via OAuth) and transmit user-initiated workouts to your Garmin calendar. We do not sell your personal or fitness data.
+      </div>
+
+      <h2>1. Who We Are</h2>
+      <p>
+        This Privacy Policy describes how <strong>Salvato Studio</strong> (&ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;), based in Georgia, United States, handles information when you visit <a href="https://skylersalvato.github.io">skylersalvato.github.io</a>, use the local <strong>Training Assembler</strong> application, or connect to our hosted Garmin workout delivery API (collectively, the &ldquo;Services&rdquo;).
+      </p>
+      <p>
+        If you have questions or wish to submit a privacy request, contact us at <a href="mailto:skylersalvato@gmail.com">skylersalvato@gmail.com</a>.
+      </p>
+
+      <h2>2. Local-First Application vs. Hosted Delivery API</h2>
+      <p>
+        Training Assembler separates local workout authoring from cloud calendar delivery:
+      </p>
+      <ul>
+        <li><strong>Data stored only on your device:</strong> Your saved workout library, tags, custom athlete zone configurations, intra-zone preferences, and generated 80/20 training plans are created and stored locally on your machine. We do not automatically upload or harvest your local files.</li>
+        <li><strong>Data processed by our hosted API:</strong> When you choose to schedule or push a workout to Garmin Connect, your local application sends that specific workout payload and scheduled date to our hosted delivery API solely to forward it to the Garmin Training API under your explicit authorization.</li>
+      </ul>
+
+      <h2>3. Information We Collect and Process</h2>
+      <p>Depending on how you interact with the Services, we may process:</p>
+      <ul>
+        <li><strong>Garmin Authorization &amp; Account Identifiers:</strong> When you connect your Garmin Connect account via OAuth, we receive and store OAuth access/refresh tokens and your Garmin user identifier necessary to authenticate workout delivery requests on your behalf.</li>
+        <li><strong>User-Initiated Workout Payloads:</strong> Structured workout definitions (such as sport type, steps, durations/distances, intensity targets, swim equipment metadata, and scheduled calendar dates) that you explicitly submit for delivery to Garmin Connect.</li>
+        <li><strong>Basic Technical &amp; Security Logs:</strong> Standard HTTP request metadata (such as IP address, timestamp, HTTP status, and error diagnostics) temporarily logged by our hosting infrastructure to maintain service reliability, rate-limiting, and security.</li>
+        <li><strong>Support Communications:</strong> If you email us for support or privacy requests, we retain your email address and message content to respond to you.</li>
+      </ul>
+      <p>
+        This website (<a href="https://skylersalvato.github.io">skylersalvato.github.io</a>) is a static informational site and does not use third-party advertising trackers or behavioral analytics cookies.
+      </p>
+
+      <h2>4. How We Use Information &amp; Explicit Consent</h2>
+      <p>
+        By connecting your Garmin account or submitting a workout through the delivery API, you consent to our processing of the submitted data solely for the following purposes:
+      </p>
+      <ul>
+        <li>Authenticating and maintaining your authorized connection with Garmin Connect;</li>
+        <li>Delivering your compiled workouts as planned activities to your Garmin Connect calendar;</li>
+        <li>Diagnosing delivery errors, preventing abuse, and complying with applicable legal obligations and Garmin Connect Developer Program requirements.</li>
+      </ul>
+      <p>
+        We do <strong>not</strong> use your workouts or Garmin data for advertising, profiling, or training third-party AI models.
+      </p>
+
+      <h2>5. Data Sharing &amp; No-Sale Commitment</h2>
+      <p>
+        <strong>We never sell, rent, or trade your personal or fitness data.</strong> We only transmit data as necessary to operate the Services:
+      </p>
+      <ul>
+        <li><strong>Garmin Connect:</strong> Workout payloads and authorization requests are transmitted to Garmin’s official APIs strictly at your direction. Your use of Garmin Connect remains governed by Garmin’s own Privacy Policy and Terms of Use.</li>
+        <li><strong>Infrastructure Providers:</strong> Our static website is hosted on GitHub Pages, and our delivery API runs on secure cloud hosting providers acting as data processors strictly for hosting, TLS termination, and request routing.</li>
+        <li><strong>Legal Requirements:</strong> We may disclose information if required to do so by applicable law, subpoena, or valid governmental request.</li>
+      </ul>
+
+      <h2>6. Data Security</h2>
+      <p>
+        All communications between your local application, our delivery API, and Garmin’s APIs are encrypted in transit using HTTPS/TLS. Stored Garmin OAuth credentials are protected using access controls and encryption at rest. While no system can guarantee absolute security, we design our API to minimize retained data so exposure risk remains as low as possible.
+      </p>
+
+      <h2>7. Data Retention &amp; Deletion</h2>
+      <ul>
+        <li><strong>Workout Delivery Payloads:</strong> Processed transiently to complete delivery to Garmin Connect and are not permanently archived as a cloud workout library.</li>
+        <li><strong>Garmin OAuth Tokens:</strong> Retained only while your integration remains active. You may revoke access at any time through your Garmin Connect account settings (<em>Connected Apps</em>) or by emailing <a href="mailto:skylersalvato@gmail.com">skylersalvato@gmail.com</a> to request immediate token deletion.</li>
+        <li><strong>Backups &amp; Logs:</strong> When you disconnect or request deletion, active authorization credentials are deleted promptly, except for temporary copies that may remain in rolling security logs or encrypted system backups for a short retention cycle before automatic expiration, or information required for legal compliance.</li>
+      </ul>
+
+      <h2>8. Your Privacy Rights</h2>
+      <p>
+        Depending on where you live (including under the GDPR, UK GDPR, or US state privacy laws such as the CCPA/CPRA), you may have rights to request access to, correction of, portability of, or deletion of personal data we hold, as well as the right to withdraw consent. Because most data stays locally on your machine, you already control your local files directly; for any server-side tokens or support records, email <a href="mailto:skylersalvato@gmail.com">skylersalvato@gmail.com</a> from your associated email address and we will respond promptly.
+      </p>
+
+      <h2>9. Minimum Age</h2>
+      <p>
+        The Services are not directed to individuals under the age of 16 (or the applicable age of digital consent in your jurisdiction), and we do not knowingly collect personal information from children.
+      </p>
+
+      <h2>10. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy as Training Assembler evolves or as Garmin API requirements change. Updates will be posted on this page with a revised Effective Date.
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>&copy; 2026 Salvato Studio · Georgia, United States</span>
+        <div class="footer-links">
+          <a href="index.html">Overview</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+          <a href="mailto:skylersalvato@gmail.com">Contact</a>
+        </div>
+      </div>
+      <p class="disclaimer-note">
+        Salvato Studio and Training Assembler are independent products and are not affiliated with, endorsed by, or sponsored by Garmin Ltd. (or its subsidiaries) or Intervals.icu. Garmin and Garmin Connect are trademarks of Garmin Ltd. or its subsidiaries.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
