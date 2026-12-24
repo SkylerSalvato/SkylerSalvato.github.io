@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Salvato Studio — Training Assembler &amp; Garmin Workout Tools</title>
-  <meta name="description" content="Salvato Studio builds Training Assembler, a local-first Garmin workout authoring and 80/20 training plan suite with native swim equipment, text-based input, and zone injection.">
+  <meta name="description" content="Salvato Studio builds Training Assembler, a local-first Garmin workout and course authoring suite with text-based input, native swim equipment, zone injection, 80/20 planning, and low-traffic route delivery.">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/logo.png">
   <link rel="stylesheet" href="styles.css">
@@ -34,7 +34,7 @@
           <span class="eyebrow">Salvato Studio · Endurance Software</span>
           <h1>Precision workout authoring for Garmin athletes and coaches.</h1>
           <p class="hero-lead">
-            <strong>Training Assembler</strong> combines the speed of text-based workout syntax with full native Garmin device fidelity—including swim equipment, lap-button rest steps, custom intra-zone targeting, and 80/20 training plan generation—while keeping your training data local to your device.
+            <strong>Training Assembler</strong> combines the speed of text-based workout syntax with full native Garmin device fidelity—including swim equipment, lap-button rest steps, custom intra-zone targeting, 80/20 training plan generation, and low-traffic course plotting—while keeping your training data local to your device.
           </p>
           <div class="cta-row">
             <a class="btn btn-primary" href="#features">Explore Training Assembler</a>
@@ -43,7 +43,7 @@
           <div class="hero-meta">
             <span>Local-first storage</span>
             <span>·</span>
-            <span>Garmin Training API integration</span>
+            <span>Garmin Training &amp; Courses APIs</span>
             <span>·</span>
             <span>Swim, Bike &amp; Run</span>
           </div>
@@ -120,6 +120,14 @@
               Automatically assemble balanced multi-week training plans targeting 80% low-intensity aerobic work and 20% moderate-to-high-intensity sessions, scaled across different weekly training volume tiers.
             </p>
           </article>
+
+          <article class="card card-wide">
+            <span class="card-tag">Routing &amp; Courses API</span>
+            <h3>Low-Traffic &amp; Bike-Path Course Planning</h3>
+            <p>
+              Plot endurance rides and runs from new or template routes favoring low-traffic roads and nearby bike paths matched to your planned workout duration, then deliver the course directly to Garmin Connect—without pulling or reading your historical activity logs.
+            </p>
+          </article>
         </div>
 
       </div>
@@ -130,16 +138,16 @@
         <div class="section-header">
           <h2>Local-First Architecture, Hosted Only for Delivery</h2>
           <p>
-            Your workouts, athlete zone configurations, and generated plans stay under your control on your own machine. Salvato Studio operates a focused relay API solely to authorize with Garmin and schedule planned workouts to your calendar.
+            Your workouts, athlete zone configurations, and generated plans stay under your control on your own machine. Salvato Studio operates a focused outbound relay API solely to authorize with Garmin and deliver newly built or template-based workouts and courses—without pulling your past activity history via the Activity API.
           </p>
         </div>
 
         <div class="arch-grid">
           <article class="card">
             <span class="step-num">1</span>
-            <h3>Local Workout Workspace</h3>
+            <h3>Local Workspace</h3>
             <p>
-              Training Assembler runs locally on your computer. Your saved workout library, tags, zone profiles, and 80/20 plans reside on your device—not in a third-party cloud database.
+              Training Assembler runs locally on your computer. Your saved workout library, tags, zone profiles, 80/20 plans, and route templates reside on your device—not in a third-party cloud database.
             </p>
           </article>
 
@@ -153,9 +161,9 @@
 
           <article class="card">
             <span class="step-num">3</span>
-            <h3>Scheduled Calendar Delivery</h3>
+            <h3>Outbound Workout &amp; Course Delivery</h3>
             <p>
-              Salvato Studio’s hosted delivery API validates your compiled workout payload and transmits it over HTTPS to the Garmin Training API so it appears on your Garmin Connect calendar as a planned activity.
+              Salvato Studio’s hosted delivery API validates your compiled workout or route payload and transmits it over HTTPS to the Garmin Training API and Courses API so it appears on your Garmin Connect calendar and devices.
             </p>
           </article>
         </div>

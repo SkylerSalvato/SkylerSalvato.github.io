@@ -35,12 +35,12 @@
       </p>
 
       <div class="callout">
-        <strong>Summary:</strong> Training Assembler is designed to run locally on your own device so your workout library, zone profiles, and training plans stay in your control. Our hosted delivery API is used strictly to authorize with Garmin Connect (via OAuth) and transmit user-initiated workouts to your Garmin calendar. We do not sell your personal or fitness data.
+        <strong>Summary:</strong> Training Assembler is designed to run locally on your own device so your workout library, zone profiles, and training plans stay in your control. Our hosted delivery API is used strictly to authorize with Garmin Connect (via OAuth) and transmit user-initiated workouts and courses built from new or template inputs. We do not pull historical Garmin user activity data via the Activity API, and we do not sell your personal or fitness data.
       </div>
 
       <h2>1. Who We Are</h2>
       <p>
-        This Privacy Policy describes how <strong>Salvato Studio</strong> (&ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;), based in Georgia, United States, handles information when you visit <a href="https://skylersalvato.github.io">skylersalvato.github.io</a>, use the local <strong>Training Assembler</strong> application, or connect to our hosted Garmin workout delivery API (collectively, the &ldquo;Services&rdquo;).
+        This Privacy Policy describes how <strong>Salvato Studio</strong> (&ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;), based in Georgia, United States, handles information when you visit <a href="https://skylersalvato.github.io">skylersalvato.github.io</a>, use the local <strong>Training Assembler</strong> application, or connect to our hosted Garmin workout and course delivery API (collectively, the &ldquo;Services&rdquo;).
       </p>
       <p>
         If you have questions or wish to submit a privacy request, contact us at <a href="mailto:skylersalvato@gmail.com">skylersalvato@gmail.com</a>.
@@ -48,18 +48,18 @@
 
       <h2>2. Local-First Application vs. Hosted Delivery API</h2>
       <p>
-        Training Assembler separates local workout authoring from cloud calendar delivery:
+        Training Assembler separates local workout and route authoring from outbound Garmin Connect delivery:
       </p>
       <ul>
-        <li><strong>Data stored only on your device:</strong> Your saved workout library, tags, custom athlete zone configurations, intra-zone preferences, and generated 80/20 training plans are created and stored locally on your machine. We do not automatically upload or harvest your local files.</li>
-        <li><strong>Data processed by our hosted API:</strong> When you choose to schedule or push a workout to Garmin Connect, your local application sends that specific workout payload and scheduled date to our hosted delivery API solely to forward it to the Garmin Training API under your explicit authorization.</li>
+        <li><strong>Data stored only on your device:</strong> Your saved workout library, tags, custom athlete zone configurations, intra-zone preferences, generated 80/20 training plans, and local route drafts are created and stored locally on your machine. We do not automatically upload or harvest your local files.</li>
+        <li><strong>Data processed by our hosted API (outbound only):</strong> When you choose to schedule a workout or send a planned course to Garmin Connect, your local application sends that specific newly built or template-derived payload to our hosted delivery API solely to forward it to the Garmin Training API or Garmin Courses API under your explicit authorization. Training Assembler does <strong>not</strong> use the Garmin Activity API to pull or store your past recorded activities.</li>
       </ul>
 
       <h2>3. Information We Collect and Process</h2>
       <p>Depending on how you interact with the Services, we may process:</p>
       <ul>
-        <li><strong>Garmin Authorization &amp; Account Identifiers:</strong> When you connect your Garmin Connect account via OAuth, we receive and store OAuth access/refresh tokens and your Garmin user identifier necessary to authenticate workout delivery requests on your behalf.</li>
-        <li><strong>User-Initiated Workout Payloads:</strong> Structured workout definitions (such as sport type, steps, durations/distances, intensity targets, swim equipment metadata, and scheduled calendar dates) that you explicitly submit for delivery to Garmin Connect.</li>
+        <li><strong>Garmin Authorization &amp; Account Identifiers:</strong> When you connect your Garmin Connect account via OAuth, we receive and store OAuth access/refresh tokens and your Garmin user identifier necessary to authenticate workout and course delivery requests on your behalf.</li>
+        <li><strong>User-Initiated Workout &amp; Course Payloads:</strong> Structured workout definitions (sport type, steps, durations/distances, intensity targets, swim equipment metadata, and scheduled calendar dates) and planned course definitions (route geometry/waypoints along low-traffic roads or bike paths) that you build from new or template inputs and explicitly submit for delivery to Garmin Connect.</li>
         <li><strong>Basic Technical &amp; Security Logs:</strong> Standard HTTP request metadata (such as IP address, timestamp, HTTP status, and error diagnostics) temporarily logged by our hosting infrastructure to maintain service reliability, rate-limiting, and security.</li>
         <li><strong>Support Communications:</strong> If you email us for support or privacy requests, we retain your email address and message content to respond to you.</li>
       </ul>
@@ -69,15 +69,15 @@
 
       <h2>4. How We Use Information &amp; Explicit Consent</h2>
       <p>
-        By connecting your Garmin account or submitting a workout through the delivery API, you consent to our processing of the submitted data solely for the following purposes:
+        By connecting your Garmin account or submitting a workout or course through the delivery API, you consent to our processing of the submitted data solely for the following purposes:
       </p>
       <ul>
         <li>Authenticating and maintaining your authorized connection with Garmin Connect;</li>
-        <li>Delivering your compiled workouts as planned activities to your Garmin Connect calendar;</li>
+        <li>Delivering your compiled workouts and planned courses to your Garmin Connect calendar and compatible devices;</li>
         <li>Diagnosing delivery errors, preventing abuse, and complying with applicable legal obligations and Garmin Connect Developer Program requirements.</li>
       </ul>
       <p>
-        We do <strong>not</strong> use your workouts or Garmin data for advertising, profiling, or training third-party AI models.
+        We do <strong>not</strong> use your workouts, routes, or Garmin data for advertising, profiling, or training third-party AI models.
       </p>
 
       <h2>5. Data Sharing &amp; No-Sale Commitment</h2>
@@ -85,7 +85,7 @@
         <strong>We never sell, rent, or trade your personal or fitness data.</strong> We only transmit data as necessary to operate the Services:
       </p>
       <ul>
-        <li><strong>Garmin Connect:</strong> Workout payloads and authorization requests are transmitted to Garmin’s official APIs strictly at your direction. Your use of Garmin Connect remains governed by Garmin’s own Privacy Policy and Terms of Use.</li>
+        <li><strong>Garmin Connect:</strong> Workout and course payloads and authorization requests are transmitted to Garmin’s official APIs strictly at your direction. Your use of Garmin Connect remains governed by Garmin’s own Privacy Policy and Terms of Use.</li>
         <li><strong>Infrastructure Providers:</strong> Our static website is hosted on GitHub Pages, and our delivery API runs on secure cloud hosting providers acting as data processors strictly for hosting, TLS termination, and request routing.</li>
         <li><strong>Legal Requirements:</strong> We may disclose information if required to do so by applicable law, subpoena, or valid governmental request.</li>
       </ul>
@@ -97,7 +97,7 @@
 
       <h2>7. Data Retention &amp; Deletion</h2>
       <ul>
-        <li><strong>Workout Delivery Payloads:</strong> Processed transiently to complete delivery to Garmin Connect and are not permanently archived as a cloud workout library.</li>
+        <li><strong>Workout &amp; Course Delivery Payloads:</strong> Processed transiently to complete delivery to Garmin Connect and are not permanently archived as a cloud workout or route library.</li>
         <li><strong>Garmin OAuth Tokens:</strong> Retained only while your integration remains active. You may revoke access at any time through your Garmin Connect account settings (<em>Connected Apps</em>) or by emailing <a href="mailto:skylersalvato@gmail.com">skylersalvato@gmail.com</a> to request immediate token deletion.</li>
         <li><strong>Backups &amp; Logs:</strong> When you disconnect or request deletion, active authorization credentials are deleted promptly, except for temporary copies that may remain in rolling security logs or encrypted system backups for a short retention cycle before automatic expiration, or information required for legal compliance.</li>
       </ul>
